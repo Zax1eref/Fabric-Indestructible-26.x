@@ -3,7 +3,7 @@
 	"id": "indestructible",
 	"version": "${version}",
 	"name": "Indestructible",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Earn permanent hearts on level-up and heal on mob kills. Killing a mob at full health grants two absorption hearts for 20 seconds.",
 	"authors": [
 		"Me!"
 	],
